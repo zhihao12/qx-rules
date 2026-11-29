@@ -1,6 +1,6 @@
 # games.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-11-28 17:23:01
-# rules: 568
+# generated: 2026-11-29 17:23:01
+# rules: 567
 host, eaasserts-a.akamaihd.net
 host, originasserts.akamaized.net
 host, gog.salesmanago.com
@@ -486,7 +486,6 @@ host-suffix, steamstat.us
 host-suffix, steamstatic.com
 host-suffix, steamstatic.com.8686c.com
 host-suffix, steamstore-a.akamaihd.net
-host-suffix, steamunlocked.net
 host-suffix, steamusercontent-a.akamaihd.net
 host-suffix, steamuserimages-a.akamaihd.net
 host-suffix, steamvideo-a.akamaihd.net
