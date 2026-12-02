@@ -1,6 +1,6 @@
 # ai.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-01 17:23:01
-# rules: 307
+# generated: 2026-12-02 17:23:02
+# rules: 308
 host-suffix, cue.im, Ai
 host-suffix, manus.ai, Ai
 host-suffix, firefly.adobe.com, Ai
@@ -220,6 +220,7 @@ host-suffix, lumalabs.ai, Ai
 host-suffix, manus.im, Ai
 host-suffix, manuscdn.com, Ai
 host-suffix, llama.com, Ai
+host-suffix, vibes.ai, Ai
 host-suffix, midjourney.com, Ai
 host-suffix, mistral.ai, Ai
 host-suffix, novita.ai, Ai
