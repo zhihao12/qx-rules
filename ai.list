@@ -1,6 +1,6 @@
 # ai.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-04 17:23:01
-# rules: 308
+# generated: 2026-12-05 17:23:01
+# rules: 310
 host-suffix, cue.im, Ai
 host-suffix, manus.ai, Ai
 host-suffix, firefly.adobe.com, Ai
@@ -253,6 +253,8 @@ host-suffix, host.livekit.cloud, Ai
 host-suffix, oaistatsig.com, Ai
 host-suffix, openai.com.cdn.cloudflare.net, Ai
 host-suffix, openai.org, Ai
+host-suffix, openaimerge.com, Ai
+host-suffix, searchgpt.com, Ai
 host-suffix, turn.livekit.cloud, Ai
 host-suffix, openart.ai, Ai
 host-suffix, openclaw.ai, Ai
