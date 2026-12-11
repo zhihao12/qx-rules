@@ -1,6 +1,6 @@
 # tiktok.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-10 17:23:01
-# rules: 56
+# generated: 2026-12-11 17:23:01
+# rules: 57
 host, lf16-effectcdn.byteeffecttos-g.com
 host, lf16-pkgcdn.pitaya-clientai.com
 host, p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
@@ -16,6 +16,7 @@ host-suffix, capcutstatic.com
 host-suffix, ibytedtos.com
 host-suffix, ibyteimg.com
 host-suffix, ipstatp.com
+host-suffix, isnssdk.com
 host-suffix, muscdn.com
 host-suffix, musical.ly
 host-suffix, sgpstatp.com
