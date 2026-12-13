@@ -1,6 +1,6 @@
 # ai.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-12 17:23:01
-# rules: 310
+# generated: 2026-12-13 17:23:01
+# rules: 316
 host-suffix, cue.im, Ai
 host-suffix, manus.ai, Ai
 host-suffix, firefly.adobe.com, Ai
@@ -155,10 +155,15 @@ host-suffix, generativeai.google, Ai
 host-suffix, generativelanguage.googleapis.com, Ai
 host-suffix, notebooklm.google, Ai
 host-suffix, notebooklm.google.com, Ai
+host, aicode.clients.google.com, Ai
+host, aicode.clients6.google.com, Ai
+host, alkalicore-pa.clients.google.com, Ai
 host, alkalicore-pa.clients6.google.com, Ai
+host, alkalimakersuite-pa.clients.google.com, Ai
 host, alkalimakersuite-pa.clients6.google.com, Ai
 host, antigravity-pa.googleapis.com, Ai
 host, antigravity.googleapis.com, Ai
+host, antigravity.static.usercontent.goog, Ai
 host, appsgenaiserver-pa.clients.google.com, Ai
 host, appsgenaiserver-pa.clients6.google.com, Ai
 host, appsgenaiserver-pa.googleapis.com, Ai
@@ -169,6 +174,7 @@ host, geminiweb-pa.clients.google.com, Ai
 host, geminiweb-pa.clients6.google.com, Ai
 host, notebooklm-pa.googleapis.com, Ai
 host, notebooklm.googleapis.com, Ai
+host, webchannel-alkalimakersuite-pa.clients.google.com, Ai
 host, webchannel-alkalimakersuite-pa.clients6.google.com, Ai
 host-suffix, aicode.googleapis.com, Ai
 host-suffix, aida.googleapis.com, Ai
