@@ -1,12 +1,13 @@
 # ai.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-14 17:23:01
-# rules: 316
+# generated: 2026-12-15 17:23:01
+# rules: 318
 host-suffix, cue.im, Ai
 host-suffix, manus.ai, Ai
 host-suffix, firefly.adobe.com, Ai
 host-suffix, firefly.adobe.io, Ai
 host, aws-language-servers.us-east-1.amazonaws.com, Ai
 host, aws-toolkit-language-servers.amazonaws.com, Ai
+host, client-telemetry.us-east-1.amazonaws.com, Ai
 host, codewhisperer.us-east-1.amazonaws.com, Ai
 host, cognito-identity.us-east-1.amazonaws.com, Ai
 host, idetoolkits-hostedfiles.amazonaws.com, Ai
@@ -182,6 +183,7 @@ host-suffix, aisandbox-pa.googleapis.com, Ai
 host-suffix, antigravity-unleash.goog, Ai
 host-suffix, flow.google, Ai
 host-suffix, flow.google.com, Ai
+host-suffix, g.ai, Ai
 host-suffix, geller-pa.googleapis.com, Ai
 host-suffix, gemini.gstatic.com, Ai
 host-suffix, gemma.ai, Ai

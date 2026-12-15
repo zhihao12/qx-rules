@@ -1,6 +1,6 @@
 # google.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-14 17:23:01
-# rules: 837
+# generated: 2026-12-15 17:23:01
+# rules: 838
 host, android.googlesource.com
 host, avail.googleflights.net
 host, c.android.clients.google.com
@@ -323,6 +323,7 @@ host-suffix, cs4hs.com
 host-suffix, dart.dev
 host-suffix, dartlang.org
 host-suffix, dartpad.dev
+host-suffix, data-vocabulary.org
 host-suffix, dataliberation.org
 host-suffix, debug.com
 host-suffix, debugproject.com
