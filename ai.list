@@ -1,10 +1,13 @@
 # ai.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-20 19:20:26
-# rules: 318
+# generated: 2026-12-21 17:23:01
+# rules: 361
 host-suffix, cue.im, Ai
 host-suffix, manus.ai, Ai
+host-suffix, 302.ai, Ai
 host-suffix, firefly.adobe.com, Ai
 host-suffix, firefly.adobe.io, Ai
+host, api.inferera.com, Ai
+host-suffix, aihubmix.com, Ai
 host, aws-language-servers.us-east-1.amazonaws.com, Ai
 host, aws-toolkit-language-servers.amazonaws.com, Ai
 host, codewhisperer.us-east-1.amazonaws.com, Ai
@@ -44,6 +47,7 @@ host, anthropic-com.ghost.io, Ai
 host, anthropic.auth0.com, Ai
 host, anthropic.com.cdn.cloudflare.net, Ai
 host, cdn.growthbook.io, Ai
+host, http-intake.logs.us5.datadoghq.com, Ai
 host, servd-anthropic-website.b-cdn.net, Ai
 host, storage.googleapis.com, Ai
 host-suffix, ant.dev, Ai
@@ -62,6 +66,8 @@ host-suffix, sillylittleguy.org, Ai
 host-keyword, datadog, Ai
 host-keyword, sentry, Ai
 host-keyword, sift, Ai
+host-suffix, anythingllm.com, Ai
+host-suffix, artificialanalysis.ai, Ai
 host-suffix, augmentcode.com, Ai
 host-suffix, bfl.ai, Ai
 host-suffix, bolt.new, Ai
@@ -72,6 +78,7 @@ host-suffix, cici.com, Ai
 host-suffix, ciciai.com, Ai
 host-suffix, ciciaicdn.com, Ai
 host-suffix, coze.com, Ai
+host-suffix, dola.com, Ai
 host-suffix, lf3-static.bytednsdoc.com, Ai
 host-suffix, marscode.com, Ai
 host-suffix, sf16-short-sg.bytedapm.com, Ai
@@ -93,33 +100,35 @@ host-suffix, cohere.com, Ai
 host-suffix, comfy.org, Ai
 host-suffix, comfyregistry.org, Ai
 host-suffix, commandcode.ai, Ai
+host-suffix, context7.com, Ai
 host-suffix, continue.dev, Ai
+host, copilot-reports.github.com, Ai
 host, location.microsoft.com, Ai
 host, odc.officeapps.live.com, Ai
+host, sydney.bing.com, Ai
+host-suffix, copilot.cloud.microsoft, Ai
+host-suffix, copilot.com, Ai
 host-suffix, copilot.microsoft.com, Ai
 host-suffix, githubcopilot.com, Ai
+host, production-copilot-host-austriaeast.webpubsub.azure.com, Ai
+host, production-copilot-host-centralus-02.webpubsub.azure.com, Ai
+host, production-copilot-host-centralus.webpubsub.azure.com, Ai
+host, production-copilot-host-eastasia.webpubsub.azure.com, Ai
+host, production-copilot-host-westus.webpubsub.azure.com, Ai
+host, production-copilot-host-westus3.webpubsub.azure.com, Ai
+host, production-copilot-host.webpubsub.azure.com, Ai
 host, api.msn.com, Ai
 host, assets.msn.com, Ai
+host, bing-shopping.microsoft-falcon.io, Ai
+host, challenges.cloudflare.com, Ai
 host, copilot-proxy.githubusercontent.com, Ai
 host, copilot-workspace.githubnext.com, Ai
 host, copilotprodattachments.blob.core.windows.net, Ai
+host, edgeservices.bing.com, Ai
 host, gateway.bingviz.microsoft.net, Ai
 host, gateway.bingviz.microsoftapp.net, Ai
-host, production-copilot-host-westus.webpubsub.azure.com, Ai
-host, self.events.data.microsoft.com, Ai
-host, sydney.bing.com, Ai
-host-suffix, algolia.net, Ai
-host-suffix, api.microsoftapp.net, Ai
-host-suffix, auth0.com, Ai
-host-suffix, bing-shopping.microsoft-falcon.io, Ai
-host-suffix, challenges.cloudflare.com, Ai
-host-suffix, client-api.arkoselabs.com, Ai
-host-suffix, edgeservices.bing.com, Ai
-host-suffix, identrust.com, Ai
-host-suffix, launchdarkly.com, Ai
-host-suffix, observeit.net, Ai
-host-suffix, stripe.com, Ai
-IP-ASN,14061,global,no-resolve
+host, origin-tracker.githubusercontent.com, Ai
+host-suffix, copilot-stg.com, Ai
 host-suffix, crewai.com, Ai
 host-suffix, cursor-cdn.com, Ai
 host-suffix, cursor.com, Ai
@@ -128,7 +137,9 @@ host-suffix, cursorapi.com, Ai
 host-suffix, cursorvm.com, Ai
 host-suffix, deepinfra.com, Ai
 host-suffix, descript.com, Ai
+host-suffix, deepwiki.com, Ai
 host-suffix, devin.ai, Ai
+host-suffix, deepwiki.org, Ai
 host-suffix, diabrowser.com, Ai
 host-suffix, diabrowser.engineering, Ai
 host-suffix, dify.ai, Ai
@@ -219,6 +230,7 @@ host-suffix, kilo.codes, Ai
 host-suffix, kiro.dev, Ai
 host-suffix, langchain.com, Ai
 host-suffix, leonardo.ai, Ai
+host-suffix, arena.ai, Ai
 host-suffix, lmarena.ai, Ai
 host-suffix, lmstudio.ai, Ai
 host-suffix, lovable.dev, Ai
@@ -231,6 +243,8 @@ host-suffix, vibes.ai, Ai
 host-suffix, midjourney.com, Ai
 host-suffix, mistral.ai, Ai
 host-suffix, novita.ai, Ai
+host, build.nvidia.com, Ai
+host, integrate.api.nvidia.com, Ai
 host-suffix, ollama.com, Ai
 host-suffix, ai.com, Ai
 host-suffix, chat.com, Ai
@@ -250,7 +264,15 @@ ip-cidr, 24.199.123.28/32, Ai, no-resolve
 ip-cidr, 64.23.132.171/32, Ai, no-resolve
 ip6-cidr, 2604:f20::/32, Ai, no-resolve
 IP-ASN,401518,global,no-resolve
+host, cdn.workos.com, Ai
+host, client-api.arkoselabs.com, Ai
+host, forwarder.workos.com, Ai
+host, frontend-apps-multi-region.workos.com, Ai
+host, images.workoscdn.com, Ai
 host, openai-api.arkoselabs.com, Ai
+host, setup.workos.com, Ai
+host, workos.imgix.net, Ai
+host, js.stripe.com, Ai
 host, openaiassets.blob.core.windows.net, Ai
 host, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net, Ai
 host, openaicomproductionae4b.blob.core.windows.net, Ai
@@ -265,9 +287,11 @@ host-suffix, openaimerge.com, Ai
 host-suffix, searchgpt.com, Ai
 host-suffix, turn.livekit.cloud, Ai
 host-suffix, openart.ai, Ai
+host-suffix, clawhub.ai, Ai
 host-suffix, openclaw.ai, Ai
 host-suffix, opencode.ai, Ai
 host-suffix, openrouter.ai, Ai
+host-suffix, openspec.dev, Ai
 host-suffix, otter.ai, Ai
 host, ppl-ai-file-upload.s3.amazonaws.com, Ai
 host, pplx-res.cloudinary.com, Ai
@@ -303,6 +327,8 @@ host-suffix, together.xyz, Ai
 host-suffix, udio.com, Ai
 host-suffix, v0.app, Ai
 host-suffix, v0.dev, Ai
+host, ai-gateway.vercel.sh, Ai
+host-suffix, voyageai.com, Ai
 host-suffix, codeium.com, Ai
 host-suffix, codeiumdata.com, Ai
 host-suffix, windsurf.build, Ai
@@ -319,3 +345,20 @@ host-suffix, youmind.ai, Ai
 host-suffix, youmind.com, Ai
 host-suffix, youmind.site, Ai
 host-suffix, zed.dev, Ai
+host-suffix, agentclientprotocol.com, Ai
+host-suffix, comfyci.org, Ai
+host-suffix, dreamgen.com, Ai
+host-suffix, magnific.com, Ai
+host-suffix, mozilla.ai, Ai
+host-suffix, notegpt.io, Ai
+host-suffix, novelai.net, Ai
+host-suffix, oystermercury.top, Ai
+host-suffix, plannotator.ai, Ai
+host-suffix, sider.ai, Ai
+host-suffix, spicywriter.com, Ai
+host-suffix, syntx.ai, Ai
+host-suffix, talkai.info, Ai
+host-suffix, tapnow.ai, Ai
+host-suffix, tripo3d.ai, Ai
+host-suffix, typesafe.ai, Ai
+host-suffix, undetectable.ai, Ai
