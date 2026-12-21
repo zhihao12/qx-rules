@@ -1,6 +1,6 @@
 # google.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-20 17:23:01
-# rules: 836
+# generated: 2026-12-20 19:20:26
+# rules: 841
 host, android.googlesource.com
 host, avail.googleflights.net
 host, c.android.clients.google.com
@@ -282,6 +282,7 @@ host-suffix, c.gle
 host-suffix, c.pki.goog
 host-suffix, cache-management-prod.google.com
 host-suffix, cache.pack.google.com
+host-suffix, calicolabs.com
 host-suffix, campuslondon.com
 host-suffix, capitalg.com
 host-suffix, certificate-transparency.dev
@@ -381,6 +382,7 @@ host-suffix, get.rsvp
 host-suffix, getbumptop.com
 host-suffix, getmdl.io
 host-suffix, getoutline.org
+host-suffix, gfiber.com
 host-suffix, ggoogle.com
 host-suffix, gipscorp.com
 host-suffix, gkecnapps.cn
@@ -667,6 +669,7 @@ host-suffix, iamremarkable.org
 host-suffix, idx.dev
 host-suffix, igoogle.com
 host-suffix, impermium.com
+host-suffix, isomorphiclabs.com
 host-suffix, itasoftware.com
 host-suffix, j2objc.org
 host-suffix, jibemobile.com
@@ -803,12 +806,14 @@ host-suffix, web.app
 host-suffix, web.dev
 host-suffix, webappfieldguide.com
 host-suffix, webmproject.org
+host-suffix, webpass.net
 host-suffix, webpkgcache.com
 host-suffix, webrtc.org
 host-suffix, weltweitwachsen.de
 host-suffix, whatbrowser.org
 host-suffix, whats.new
 host-suffix, widevine.com
+host-suffix, wing.com
 host-suffix, withgoogle.com
 host-suffix, womenwill.com
 host-suffix, womenwill.com.br

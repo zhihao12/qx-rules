@@ -1,6 +1,6 @@
 # streaming.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-20 17:23:01
-# rules: 424
+# generated: 2026-12-20 19:20:26
+# rules: 425
 host-suffix, crunchyroll.com
 host-suffix, hotstar.com
 host-suffix, viki.com
@@ -259,6 +259,7 @@ host, youtubei.googleapis.com
 host, yt3.ggpht.com
 host-suffix, ggpht.com
 host-suffix, gvt1.com
+host-suffix, youtube-3rd-party.com
 host-suffix, youtube.ae
 host-suffix, youtube.al
 host-suffix, youtube.am
