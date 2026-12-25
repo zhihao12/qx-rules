@@ -1,6 +1,6 @@
 # ai.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-24 17:23:01
-# rules: 471
+# generated: 2026-12-25 17:23:01
+# rules: 474
 host-suffix, cue.im, Ai
 host-suffix, manus.ai, Ai
 host-suffix, 302.ai, Ai
@@ -467,6 +467,9 @@ host-suffix, youmind.ai, Ai
 host-suffix, youmind.com, Ai
 host-suffix, youmind.site, Ai
 host-suffix, zed.dev, Ai
+host, alkalimakersuiteapplets.pa.clients.google.com, Ai
+host, alkalimakersuiteapplets.pa.clients6.google.com, Ai
+host-suffix, ai.dev, Ai
 host-suffix, dreamgen.com, Ai
 host-suffix, mozilla.ai, Ai
 host-suffix, spicywriter.com, Ai
