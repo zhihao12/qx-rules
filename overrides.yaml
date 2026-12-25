@@ -867,3 +867,643 @@ rules:
     policy: Ai
     src_line: 0
     note: Manus 备用域补全（2026-11-27；manus.im 已由上游 Ai 源收录，此域此前无覆盖）
+  - out: ai.list
+    type: host-suffix
+    value: today.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: direct.list
+    type: host-suffix
+    value: todayai.cn
+    policy: direct
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: instinct.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: hark.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: town.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: highlightai.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: phia.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: tolan.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: simular.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: zo.computer
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: nousresearch.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: poke.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: trymartin.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: fyxer.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: cora.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: shortwave.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: ohai.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: limitless.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: omi.me
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: bee.computer
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: friend.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: browser-use.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: gumloop.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: abacus.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: lyzr.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: wordware.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: lindy.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: sierra.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: decagon.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: parloa.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: eliseai.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: composio.dev
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: nango.dev
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: vellum.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: wabi.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: wajo.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: openclaw.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: hermes-agent.nousresearch.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: copilotkit.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: cognition.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: devin.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: windsurf.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: codeium.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: tabnine.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: sourcegraph.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: replit.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: v0.dev
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: lovable.dev
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: bolt.new
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: stackblitz.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: glitch.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: modal.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: baseten.co
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: anyscale.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: weights-biases.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: wandb.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: langsmith.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: arize.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: helicone.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: portkey.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: litellm.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: ollama.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: lmstudio.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: jan.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: gpt4all.io
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: koboldai.org
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: sillytavern.app
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: pachat.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: grok.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: x.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: perplexity.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: poe.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: openrouter.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: huggingface.co
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: replicate.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: together.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: fireworks.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: groq.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: deepseek.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: moonshot.cn
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: kimi.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: zhipuai.cn
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: bigmodel.cn
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: minimax.io
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: stepfun.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: 01.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: baichuan-ai.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: suno.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: udio.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: runwayml.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: pika.art
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: klingai.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: hailuoai.video
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: vidu.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: luma.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: ideogram.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: leonardo.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: midjourney.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: stability.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: blackforestlabs.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: fal.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: elevenlabs.io
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: fish.audio
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: cartesia.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: deepgram.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: assemblyai.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: mem0.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: langchain.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: llamaindex.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: crewai.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: autogen.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: dify.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: coze.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: make.fun
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: 25ch.jp
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: keenable.ai
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: twtapi.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: agentmail.to
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: resend.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: supabase.co
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: vercel.app
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: netlify.app
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: pages.dev
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: workers.dev
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: railway.app
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: render.com
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: fly.io
+    policy: Ai
+    note: 2026-12-25 补新 AI 服务
+  - out: ai.list
+    type: host-suffix
+    value: api.touch-moblie.com
+    policy: reject
+    note: 2026-12-25 补新 AI 服务
