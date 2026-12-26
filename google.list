@@ -1,6 +1,6 @@
 # google.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-25 17:23:01
-# rules: 841
+# generated: 2026-12-26 17:23:01
+# rules: 844
 host, android.googlesource.com
 host, avail.googleflights.net
 host, c.android.clients.google.com
@@ -167,6 +167,8 @@ host-suffix, 466453.com
 host-suffix, abc.xyz
 host-suffix, actifio.com
 host-suffix, adgoogle.net
+host-suffix, aicode.googleapis.com
+host-suffix, aida.googleapis.com
 host-suffix, amp.dev
 host-suffix, ampproject.com
 host-suffix, ampproject.net
@@ -372,6 +374,7 @@ host-suffix, g2.gstatic.com
 host-suffix, g3.gstatic.com
 host-suffix, gateway.dev
 host-suffix, gcr.io
+host-suffix, geller-pa.googleapis.com
 host-suffix, gerritcodereview.com
 host-suffix, get.app
 host-suffix, get.dev

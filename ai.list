@@ -1,6 +1,6 @@
 # ai.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-25 17:23:01
-# rules: 474
+# generated: 2026-12-26 17:23:01
+# rules: 475
 host-suffix, cue.im, Ai
 host-suffix, manus.ai, Ai
 host-suffix, 302.ai, Ai
@@ -208,10 +208,15 @@ host-suffix, notebooklm.google, Ai
 host-suffix, notebooklm.google.com, Ai
 host, aicode.clients.google.com, Ai
 host, aicode.clients6.google.com, Ai
+host, aicode.googleapis.com, Ai
+host, aida.googleapis.com, Ai
+host, aisandbox-pa.googleapis.com, Ai
 host, alkalicore-pa.clients.google.com, Ai
 host, alkalicore-pa.clients6.google.com, Ai
 host, alkalimakersuite-pa.clients.google.com, Ai
 host, alkalimakersuite-pa.clients6.google.com, Ai
+host, alkalimakersuiteapplets.pa.clients.google.com, Ai
+host, alkalimakersuiteapplets.pa.clients6.google.com, Ai
 host, antigravity-pa.googleapis.com, Ai
 host, antigravity.googleapis.com, Ai
 host, antigravity.static.usercontent.goog, Ai
@@ -221,35 +226,34 @@ host, appsgenaiserver-pa.googleapis.com, Ai
 host, cloudaicompanion.googleapis.com, Ai
 host, cloudcode-pa.googleapis.com, Ai
 host, daily-cloudcode-pa.googleapis.com, Ai
+host, geller-pa.googleapis.com, Ai
 host, geminiweb-pa.clients.google.com, Ai
 host, geminiweb-pa.clients6.google.com, Ai
+host, labstailwind.pa.googleapis.com, Ai
 host, notebooklm-pa.googleapis.com, Ai
 host, notebooklm.googleapis.com, Ai
+host, proactivebackend-pa.googleapis.com, Ai
+host, robinfrontend-pa.googleapis.com, Ai
 host, webchannel-alkalimakersuite-pa.clients.google.com, Ai
 host, webchannel-alkalimakersuite-pa.clients6.google.com, Ai
-host-suffix, aicode.googleapis.com, Ai
-host-suffix, aida.googleapis.com, Ai
-host-suffix, aisandbox-pa.googleapis.com, Ai
+host-suffix, ai.dev, Ai
 host-suffix, antigravity-unleash.goog, Ai
 host-suffix, flow.google, Ai
 host-suffix, flow.google.com, Ai
 host-suffix, g.ai, Ai
-host-suffix, geller-pa.googleapis.com, Ai
 host-suffix, gemini.gstatic.com, Ai
 host-suffix, gemma.ai, Ai
 host-suffix, jules.google, Ai
 host-suffix, jules.google.com, Ai
 host-suffix, labs.google, Ai
 host-suffix, labs.google.com, Ai
-host-suffix, labstailwind.pa.googleapis.com, Ai
 host-suffix, makersuite.google.com, Ai
 host-suffix, notebook.google, Ai
 host-suffix, notebook.google.com, Ai
 host-suffix, opal.google, Ai
 host-suffix, opal.google.com, Ai
-host-suffix, proactivebackend-pa.googleapis.com, Ai
-host-suffix, robinfrontend-pa.googleapis.com, Ai
 host-suffix, stitch.withgoogle.com, Ai
+host-suffix, aisandbox-pa.googleapis.com, Ai
 host-suffix, flowmusic.app, Ai
 host-suffix, producer.ai, Ai
 host-suffix, riffusion.com, Ai
@@ -467,9 +471,6 @@ host-suffix, youmind.ai, Ai
 host-suffix, youmind.com, Ai
 host-suffix, youmind.site, Ai
 host-suffix, zed.dev, Ai
-host, alkalimakersuiteapplets.pa.clients.google.com, Ai
-host, alkalimakersuiteapplets.pa.clients6.google.com, Ai
-host-suffix, ai.dev, Ai
 host-suffix, dreamgen.com, Ai
 host-suffix, mozilla.ai, Ai
 host-suffix, spicywriter.com, Ai
