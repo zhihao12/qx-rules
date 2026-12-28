@@ -1507,3 +1507,15 @@ rules:
     value: api.touch-moblie.com
     policy: reject
     note: 2026-12-25 补新 AI 服务
+
+# Dola/Cici 排除名单（2026-12-28 桑令远程表去掉）：上游 Ai 源带入的
+# dola.com/cici.com/ciciai.com/ciciaicdn.com 不进任何远程表，生成器按后缀剔除。
+exclude:
+  - value: dola.com
+    note: Dola 远程表去掉 2026-12-28
+  - value: cici.com
+    note: Dola 前身 Cici 远程表去掉 2026-12-28
+  - value: ciciai.com
+    note: Dola 前身 Cici 远程表去掉 2026-12-28
+  - value: ciciaicdn.com
+    note: Dola 前身 Cici 远程表去掉 2026-12-28

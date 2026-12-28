@@ -1,6 +1,6 @@
 # ai.list | 自建订阅表（gen.py 生成，勿手改）
 # generated: 2026-12-27 17:23:01
-# rules: 475
+# rules: 471
 host-suffix, cue.im, Ai
 host-suffix, manus.ai, Ai
 host-suffix, 302.ai, Ai
@@ -83,11 +83,7 @@ host-suffix, bolt.new, Ai
 host-suffix, abtestvm-sg.bytedance.com, Ai
 host-suffix, bytegate-sg.byteintlapi.com, Ai
 host-suffix, byteoversea.com, Ai
-host-suffix, cici.com, Ai
-host-suffix, ciciai.com, Ai
-host-suffix, ciciaicdn.com, Ai
 host-suffix, coze.com, Ai
-host-suffix, dola.com, Ai
 host-suffix, lf3-static.bytednsdoc.com, Ai
 host-suffix, marscode.com, Ai
 host-suffix, sf16-short-sg.bytedapm.com, Ai

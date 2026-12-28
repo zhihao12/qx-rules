@@ -236,6 +236,21 @@ def main():
                 filtered.append(rule)
             stream = filtered
 
+    # overrides.yaml exclude 名单：域名自身或任一父域在名单内即剔除，
+    # 作用于全部输出表的 host / host-suffix 规则（上游带入也剔）。
+    exclude_set = {
+        str(item["value"]).strip().lower()
+        for item in overrides_doc.get("exclude", []) if item.get("value")
+    }
+    if exclude_set:
+        stream = [
+            rule for rule in stream
+            if not (
+                rule["type"] in ("host", "host-suffix")
+                and any(a in exclude_set for a in ancestors_or_self(rule["value"]))
+            )
+        ]
+
     # 影子消解 + 透传去重（沿全局序）
     claimed_suf = set()
     claimed_host = set()
