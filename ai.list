@@ -1,6 +1,6 @@
 # ai.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-27 17:23:01
-# rules: 471
+# generated: 2026-12-28 17:23:01
+# rules: 477
 host-suffix, cue.im, Ai
 host-suffix, manus.ai, Ai
 host-suffix, 302.ai, Ai
@@ -83,7 +83,11 @@ host-suffix, bolt.new, Ai
 host-suffix, abtestvm-sg.bytedance.com, Ai
 host-suffix, bytegate-sg.byteintlapi.com, Ai
 host-suffix, byteoversea.com, Ai
+host-suffix, cici.com, Ai
+host-suffix, ciciai.com, Ai
+host-suffix, ciciaicdn.com, Ai
 host-suffix, coze.com, Ai
+host-suffix, dola.com, Ai
 host-suffix, lf3-static.bytednsdoc.com, Ai
 host-suffix, marscode.com, Ai
 host-suffix, sf16-short-sg.bytedapm.com, Ai
@@ -230,6 +234,7 @@ host, notebooklm-pa.googleapis.com, Ai
 host, notebooklm.googleapis.com, Ai
 host, proactivebackend-pa.googleapis.com, Ai
 host, robinfrontend-pa.googleapis.com, Ai
+host, stitch.googleapis.com, Ai
 host, webchannel-alkalimakersuite-pa.clients.google.com, Ai
 host, webchannel-alkalimakersuite-pa.clients6.google.com, Ai
 host-suffix, ai.dev, Ai
@@ -248,6 +253,7 @@ host-suffix, notebook.google, Ai
 host-suffix, notebook.google.com, Ai
 host-suffix, opal.google, Ai
 host-suffix, opal.google.com, Ai
+host-suffix, stitch.google.com, Ai
 host-suffix, stitch.withgoogle.com, Ai
 host-suffix, aisandbox-pa.googleapis.com, Ai
 host-suffix, flowmusic.app, Ai
