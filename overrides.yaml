@@ -855,6 +855,30 @@ rules:
     policy: Telegram
     src_line: 0
     note: 第三方 Telegram 客户端（2026-11-18 与 Swiftgram 同类一并补入；blackmatrix7 表原条目）
+  - out: telegram.list
+    type: host-suffix
+    value: dola.com
+    policy: Telegram
+    src_line: 0
+    note: Dola（字节豆包海外版）2026-12-28 桑令由 Ai 分流改走 TG 分流；美国不支持，走 Telegram 组出口
+  - out: telegram.list
+    type: host-suffix
+    value: cici.com
+    policy: Telegram
+    src_line: 0
+    note: Dola 前身 Cici，2026-12-28 桑令随 Dola 改走 TG 分流
+  - out: telegram.list
+    type: host-suffix
+    value: ciciai.com
+    policy: Telegram
+    src_line: 0
+    note: Dola 前身 Cici，2026-12-28 桑令随 Dola 改走 TG 分流
+  - out: telegram.list
+    type: host-suffix
+    value: ciciaicdn.com
+    policy: Telegram
+    src_line: 0
+    note: Dola 前身 Cici CDN，2026-12-28 桑令随 Dola 改走 TG 分流
   - out: ai.list
     type: host-suffix
     value: cue.im
@@ -1508,14 +1532,5 @@ rules:
     policy: reject
     note: 2026-12-25 补新 AI 服务
 
-# Dola/Cici 排除名单（2026-12-28 桑令远程表去掉）：上游 Ai 源带入的
-# dola.com/cici.com/ciciai.com/ciciaicdn.com 不进任何远程表，生成器按后缀剔除。
-exclude:
-  - value: dola.com
-    note: Dola 远程表去掉 2026-12-28
-  - value: cici.com
-    note: Dola 前身 Cici 远程表去掉 2026-12-28
-  - value: ciciai.com
-    note: Dola 前身 Cici 远程表去掉 2026-12-28
-  - value: ciciaicdn.com
-    note: Dola 前身 Cici 远程表去掉 2026-12-28
+# Dola/Cici 四域已于 2026-12-28 按桑令改入 telegram.list（见上方 rules），
+# overrides 在前认领后缀，上游 Ai 源同名条目被影子消解，不再需要 exclude 名单。
