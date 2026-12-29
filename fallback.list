@@ -1,6 +1,6 @@
 # fallback.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-28 17:23:01
-# rules: 376
+# generated: 2026-12-29 13:10:30
+# rules: 373
 host-suffix, 500px.com
 host-suffix, 9cache.com
 host-suffix, 9gag.com
@@ -201,7 +201,6 @@ host-suffix, urbandictionary.com
 host-suffix, ustream.tv
 host-suffix, v2ex.com
 host-suffix, venturebeat.com
-host-suffix, vercel.app
 host-suffix, viber.com
 host-suffix, vivaldi.com
 host-suffix, voxer.com
@@ -249,8 +248,6 @@ host-suffix, bloomberg.cn
 host-suffix, bloomberg.com
 host-suffix, bloomberg.de
 host-suffix, bloombergview.com
-host-suffix, pages.dev
-host-suffix, workers.dev
 host-suffix, clubhouseapi.com
 host-suffix, joinclubhouse.com
 host, clubhouse.pubnubapi.com
