@@ -1,6 +1,6 @@
 # ai.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-29 17:23:01
-# rules: 561
+# generated: 2026-12-30 17:23:01
+# rules: 592
 host-suffix, cue.im, Ai
 host-suffix, manus.ai, Ai
 host-suffix, today.ai, Ai
@@ -130,12 +130,15 @@ host-suffix, render.com, Ai
 host-suffix, fly.io, Ai
 host-suffix, api.touch-moblie.com, Ai
 host-suffix, 302.ai, Ai
+host-suffix, acestudio.ai, Ai
+host-suffix, tdacestudio.com, Ai
 host-suffix, agentclientprotocol.com, Ai
 host-suffix, firefly.adobe.com, Ai
 host-suffix, firefly.adobe.io, Ai
 host, api.inferera.com, Ai
 host-suffix, aihubmix.com, Ai
 host-suffix, aiva.ai, Ai
+host-suffix, akool.com, Ai
 host, aws-language-servers.us-east-1.amazonaws.com, Ai
 host, aws-toolkit-language-servers.amazonaws.com, Ai
 host, codewhisperer.us-east-1.amazonaws.com, Ai
@@ -194,6 +197,7 @@ host-keyword, datadog, Ai
 host-keyword, sentry, Ai
 host-keyword, sift, Ai
 host-suffix, anythingllm.com, Ai
+host-suffix, arcads.ai, Ai
 host-suffix, artificialanalysis.ai, Ai
 host-suffix, augmentcode.com, Ai
 host, speech.azure.us, Ai
@@ -205,6 +209,7 @@ host-suffix, voice.speech.microsoft.com, Ai
 host-suffix, beatoven.ai, Ai
 host, prompt-to-audio.lovable.app, Ai
 host-suffix, bfl.ai, Ai
+host-suffix, boomy.com, Ai
 host-suffix, abtestvm-sg.bytedance.com, Ai
 host-suffix, bytegate-sg.byteintlapi.com, Ai
 host-suffix, byteoversea.com, Ai
@@ -264,11 +269,17 @@ host, gateway.bingviz.microsoft.net, Ai
 host, gateway.bingviz.microsoftapp.net, Ai
 host, origin-tracker.githubusercontent.com, Ai
 host-suffix, copilot-stg.com, Ai
+host-suffix, creatify.ai, Ai
 host-suffix, cursor-cdn.com, Ai
 host-suffix, cursor.com, Ai
 host-suffix, cursor.sh, Ai
 host-suffix, cursorapi.com, Ai
 host-suffix, cursorvm.com, Ai
+host, d-id-animations-prod.s3.us-west-2.amazonaws.com, Ai
+host, d-id-clips-prod.s3.us-west-2.amazonaws.com, Ai
+host, d-id-public-bucket.s3.us-west-2.amazonaws.com, Ai
+host, d-id-talks-prod.s3.us-west-2.amazonaws.com, Ai
+host-suffix, d-id.com, Ai
 host-suffix, deepinfra.com, Ai
 host-suffix, descript.com, Ai
 host-suffix, deepwiki.com, Ai
@@ -299,6 +310,10 @@ host-suffix, factory.ai, Ai
 host-suffix, fal.media, Ai
 host-suffix, fal.run, Ai
 host-suffix, falrun.com, Ai
+host, weave.figma.com, Ai
+host-suffix, weavy.ai, Ai
+host-suffix, flora.ai, Ai
+host-suffix, florafauna.ai, Ai
 host-suffix, flova.ai, Ai
 host-suffix, gamma.app, Ai
 host-suffix, genspark.ai, Ai
@@ -358,6 +373,7 @@ host-suffix, flow.google.com, Ai
 host-suffix, g.ai, Ai
 host-suffix, gemini.gstatic.com, Ai
 host-suffix, gemma.ai, Ai
+host-suffix, google.ai, Ai
 host-suffix, jules.google, Ai
 host-suffix, jules.google.com, Ai
 host-suffix, labs.google, Ai
@@ -388,6 +404,7 @@ host-suffix, grammarly.com, Ai
 host-suffix, h2o.ai, Ai
 host-suffix, happyhorse.com, Ai
 host-suffix, happywan.com, Ai
+host-suffix, hedra.com, Ai
 host-suffix, heygen.ai, Ai
 host-suffix, heygen.com, Ai
 host, images.higgs.ai, Ai
@@ -409,6 +426,10 @@ host, tempfile.redpandaai.co, Ai
 host-suffix, kilo.ai, Ai
 host-suffix, kilo.codes, Ai
 host-suffix, kiro.dev, Ai
+host, arpeggi-prod-public.s3.us-west-2.amazonaws.com, Ai
+host-suffix, arpeggi.io, Ai
+host-suffix, kits.ai, Ai
+host-suffix, kitsstorage.com, Ai
 host-suffix, krea.ai, Ai
 host-suffix, arena.ai, Ai
 host-suffix, lmarena.ai, Ai
@@ -425,7 +446,11 @@ host-suffix, manus.im, Ai
 host-suffix, manuscdn.com, Ai
 host-suffix, llama.com, Ai
 host-suffix, vibes.ai, Ai
+host-suffix, captions-cdn.xyz, Ai
+host-suffix, captions.ai, Ai
+host-suffix, mirage.app, Ai
 host-suffix, mistral.ai, Ai
+host-suffix, mubert.com, Ai
 host-suffix, mureka.ai, Ai
 host-suffix, murf.ai, Ai
 host-suffix, musicgpt.com, Ai
@@ -486,6 +511,7 @@ host, www.clawhub.com, Ai
 host-suffix, clawhub.ai, Ai
 host-suffix, opencode.ai, Ai
 host-suffix, openspec.dev, Ai
+host-suffix, opus.pro, Ai
 host-suffix, otter.ai, Ai
 host, ppl-ai-file-upload.s3.amazonaws.com, Ai
 host, pplx-res.cloudinary.com, Ai
@@ -495,6 +521,7 @@ host-suffix, phind.com, Ai
 host-suffix, pixverse.ai, Ai
 host-suffix, plannotator.ai, Ai
 host-suffix, poecdn.net, Ai
+host-suffix, pollo.ai, Ai
 host-suffix, qoder.com, Ai
 host-suffix, rask.ai, Ai
 host-suffix, recraft.ai, Ai
@@ -504,6 +531,9 @@ host-suffix, repl.co, Ai
 host-suffix, repl.it, Ai
 host-suffix, replit.app, Ai
 host-suffix, replit.dev, Ai
+host, rh-hk-canvas-files.xiaoyaoyou.com, Ai
+host, rh-hk-images.xiaoyaoyou.com, Ai
+host-suffix, runninghub.ai, Ai
 host-suffix, runway.com, Ai
 host, dnznrvs05pmza.cloudfront.net, Ai
 host, runway-static-assets.s3.amazonaws.com, Ai
@@ -519,6 +549,8 @@ host-suffix, speechify.ai, Ai
 host-suffix, speechify.com, Ai
 host, us-central1-speechifymobile.cloudfunctions.net, Ai
 host-suffix, stableaudio.com, Ai
+host-suffix, submagic.co, Ai
+host-suffix, submagic.pro, Ai
 host-suffix, suno.ai, Ai
 host-suffix, synthesia.io, Ai
 host-suffix, syntx.ai, Ai
@@ -557,7 +589,6 @@ host-suffix, youmind.com, Ai
 host-suffix, youmind.site, Ai
 host-suffix, zed.dev, Ai
 host-suffix, dreamgen.com, Ai
-host-suffix, google.ai, Ai
 host-suffix, mozilla.ai, Ai
 host-suffix, spicywriter.com, Ai
 host-suffix, talkai.info, Ai
