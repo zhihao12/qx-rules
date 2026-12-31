@@ -1,6 +1,6 @@
 # fallback.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-30 17:23:01
-# rules: 373
+# generated: 2026-12-31 17:23:01
+# rules: 375
 host-suffix, 500px.com
 host-suffix, 9cache.com
 host-suffix, 9gag.com
@@ -24,6 +24,7 @@ host-suffix, bbc.com
 host-suffix, behance.net
 host-suffix, bit.ly
 host-suffix, bittorrent.com
+host-suffix, bloglovin.com
 host-suffix, blubrry.com
 host-suffix, box.com
 host-suffix, brave.com
@@ -132,6 +133,7 @@ host-suffix, openvpn.net
 host-suffix, owltail.com
 host-suffix, oxfordscholarship.com
 host-suffix, parsevideo.com
+host-suffix, paste.ee
 host-suffix, pastie.org
 host-suffix, patreon.com
 host-suffix, pcloud.com

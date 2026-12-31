@@ -1,6 +1,6 @@
 # microsoft.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-30 17:23:01
-# rules: 697
+# generated: 2026-12-31 17:23:01
+# rules: 700
 host, bg.v4.a.dl.ws.microsoft.com
 host, bg4.v4.a.dl.ws.microsoft.com
 host, bj1.api.bing.com
@@ -39,6 +39,7 @@ host, edge.microsoft.com
 host, iecvlist.microsoft.com
 host, msedge.api.cdp.microsoft.com
 host, oneclient.sfx.ms
+host, teams.events.data.microsoft.com
 host-suffix, 1drv.ms
 host-suffix, 21vbc.com
 host-suffix, 21vbluecloud.com
@@ -150,6 +151,7 @@ host-suffix, bing.net
 host-suffix, bing123.com
 host-suffix, bing135.com
 host-suffix, bing4.com
+host-suffix, bingads.com
 host-suffix, bingagencyawards.com
 host-suffix, bingapis.com
 host-suffix, bingapistatistics.com
@@ -352,6 +354,7 @@ host-suffix, microsoft365.com
 host-suffix, microsoftaccountguard.com
 host-suffix, microsoftadc.com
 host-suffix, microsoftads.com
+host-suffix, microsoftadvertising.com
 host-suffix, microsoftadvertisingregionalawards.com
 host-suffix, microsoftaffiliates.com
 host-suffix, microsoftapp.net

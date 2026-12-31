@@ -1,5 +1,5 @@
 # ai.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-30 17:23:01
+# generated: 2026-12-31 17:23:01
 # rules: 592
 host-suffix, cue.im, Ai
 host-suffix, manus.ai, Ai
@@ -141,6 +141,7 @@ host-suffix, aiva.ai, Ai
 host-suffix, akool.com, Ai
 host, aws-language-servers.us-east-1.amazonaws.com, Ai
 host, aws-toolkit-language-servers.amazonaws.com, Ai
+host, client-telemetry.us-east-1.amazonaws.com, Ai
 host, codewhisperer.us-east-1.amazonaws.com, Ai
 host, cognito-identity.us-east-1.amazonaws.com, Ai
 host, idetoolkits-hostedfiles.amazonaws.com, Ai
@@ -213,12 +214,11 @@ host-suffix, boomy.com, Ai
 host-suffix, abtestvm-sg.bytedance.com, Ai
 host-suffix, bytegate-sg.byteintlapi.com, Ai
 host-suffix, byteoversea.com, Ai
-host-suffix, lf3-static.bytednsdoc.com, Ai
 host-suffix, marscode.com, Ai
 host-suffix, sf16-short-sg.bytedapm.com, Ai
-host-suffix, starling.zijieapi.com, Ai
 host-suffix, trae-api-sg.mchost.guru, Ai
 host-suffix, trae.ai, Ai
+host-suffix, traecdn.ai, Ai
 host-suffix, tron-sg.bytelemon.com, Ai
 host, ark.ap-southeast.bytepluses.com, Ai
 host, ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com, Ai

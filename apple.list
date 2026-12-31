@@ -1,6 +1,6 @@
 # apple.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2026-12-30 17:23:01
-# rules: 1867
+# generated: 2026-12-31 17:23:01
+# rules: 1868
 host, apps.apple.com
 host, a1.mzstatic.com
 host, a2.mzstatic.com
@@ -79,6 +79,7 @@ host, download.developer.apple.com
 host, downloaddispatch.itunes.apple.com
 host, e16991.b.akamaiedge.net
 host, edge.apple
+host, experiments.apple.com
 host, fides-pol.apple.com
 host, gateway.icloud.com
 host, gs-loc-cn.apple.com
