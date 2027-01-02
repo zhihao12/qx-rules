@@ -1532,5 +1532,36 @@ rules:
     policy: reject
     note: 2026-12-25 补新 AI 服务
 
+  - out: direct.list
+    type: host-suffix
+    value: dyttzyapi.com
+    policy: direct
+    note: WeBox 国内采集源电影天堂直连（2027-01-03 桑令，代理出口被国内站风控）
+  - out: direct.list
+    type: host-suffix
+    value: lziapi.com
+    policy: direct
+    note: WeBox 国内采集源量子资源直连（2027-01-03 桑令，代理出口被国内站风控）
+  - out: direct.list
+    type: host-suffix
+    value: ffzyapi.com
+    policy: direct
+    note: WeBox 国内采集源非凡资源直连（2027-01-03 桑令，代理出口被国内站风控）
+  - out: direct.list
+    type: host-suffix
+    value: wsyzy.net
+    policy: direct
+    note: WeBox 国内采集源无水印资源直连（2027-01-03 桑令，代理出口被国内站风控）
+  - out: direct.list
+    type: host-suffix
+    value: apibfzy.com
+    policy: direct
+    note: WeBox 国内采集源暴风资源直连（2027-01-03 桑令，代理出口被国内站风控）
+  - out: direct.list
+    type: host-suffix
+    value: bfzy.tv
+    policy: direct
+    note: WeBox 国内采集源暴风资源直连（2027-01-03 桑令，代理出口被国内站风控）
+
 # Dola/Cici 四域已于 2026-12-28 按桑令改入 telegram.list（见上方 rules），
 # overrides 在前认领后缀，上游 Ai 源同名条目被影子消解，不再需要 exclude 名单。
