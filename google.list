@@ -1,6 +1,6 @@
 # google.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2027-01-01 17:23:01
-# rules: 843
+# generated: 2027-01-02 13:48:15
+# rules: 848
 host, android.googlesource.com
 host, avail.googleflights.net
 host, c.android.clients.google.com
@@ -39,6 +39,7 @@ host, googleapis-cn.com
 host, googleapps-cn.com
 host, gstatic-cn.com
 host, gstaticadssl.l.google.com
+host, gtm.oasisfeng.com
 host, i.pki.goog
 host, imasdk.googleapis.com
 host, lens.l.google.com
@@ -326,6 +327,7 @@ host-suffix, cs4hs.com
 host-suffix, dart.dev
 host-suffix, dartlang.org
 host-suffix, dartpad.dev
+host-suffix, data-vocabulary.org
 host-suffix, dataliberation.org
 host-suffix, debug.com
 host-suffix, debugproject.com
@@ -340,6 +342,7 @@ host-suffix, digitalattackmap.com
 host-suffix, dl.google.com
 host-suffix, dl.l.google.com
 host-suffix, docs.new
+host-suffix, doubleclick.cn
 host-suffix, download.mlcc.google.com
 host-suffix, download.tensorflow.google.com
 host-suffix, episodic.com
@@ -650,9 +653,11 @@ host-suffix, gstatic.cn
 host-suffix, gstatic.com
 host-suffix, gstaticcnapps.cn
 host-suffix, gsuite.com
+host-suffix, gtm.oasisfeng.com
 host-suffix, gv.com
 host-suffix, gvt0.com
 host-suffix, gvt2-cn.com
+host-suffix, gvt3.com
 host-suffix, gvt5.com
 host-suffix, gvt6.com
 host-suffix, gvt7.com

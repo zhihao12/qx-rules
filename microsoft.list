@@ -1,6 +1,6 @@
 # microsoft.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2027-01-01 17:23:01
-# rules: 697
+# generated: 2027-01-02 13:48:15
+# rules: 698
 host, bg.v4.a.dl.ws.microsoft.com
 host, bg4.v4.a.dl.ws.microsoft.com
 host, bj1.api.bing.com
@@ -39,6 +39,7 @@ host, edge.microsoft.com
 host, iecvlist.microsoft.com
 host, msedge.api.cdp.microsoft.com
 host, oneclient.sfx.ms
+host, teams.events.data.microsoft.com
 host-suffix, 1drv.ms
 host-suffix, 21vbc.com
 host-suffix, 21vbluecloud.com

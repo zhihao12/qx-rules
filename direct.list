@@ -1,6 +1,6 @@
 # direct.list | 自建订阅表（gen.py 生成，勿手改）
-# generated: 2027-01-01 17:23:01
-# rules: 57
+# generated: 2027-01-02 13:48:15
+# rules: 63
 host-suffix, icbc.com.cn
 host-suffix, ccb.com
 host-suffix, abchina.com
@@ -21,6 +21,12 @@ host-suffix, unionpay.com
 host-suffix, 95516.com
 host-suffix, 10086.cn
 host-suffix, todayai.cn
+host-suffix, dyttzyapi.com
+host-suffix, lziapi.com
+host-suffix, ffzyapi.com
+host-suffix, wsyzy.net
+host-suffix, apibfzy.com
+host-suffix, bfzy.tv
 host, dl.wechat.com
 host, dldir1.qq.com
 host, sgfindershort.wechat.com
